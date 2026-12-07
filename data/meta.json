@@ -1,9 +1,9 @@
 {
   "source": "TCGplayer + Limitless Play",
   "format": "standard regulation",
-  "sampleSize": 90,
+  "sampleSize": 120,
   "from": "2026-11-08",
-  "to": "2026-11-29",
+  "to": "2026-12-06",
   "decks": [
     {
       "rank": 1,
@@ -13,8 +13,8 @@
         "Green",
         "Red"
       ],
-      "points": 41,
-      "share": 45.56,
+      "points": 42,
+      "share": 35,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Green-Luffy/553103",
       "lists": [
         {
@@ -244,10 +244,78 @@
       "colors": [
         "Blue"
       ],
-      "points": 21,
-      "share": 23.33,
-      "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Rocks/552656",
+      "points": 26,
+      "share": 21.67,
+      "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Rocks/553917",
       "lists": [
+        {
+          "place": "1st",
+          "placeMin": 1,
+          "player": "Buri_Burinsson",
+          "event": "Regional Utrecht",
+          "date": "2026-12-06",
+          "players": 1024,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Rocks/553917",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP08-051",
+              "count": 3
+            },
+            {
+              "id": "OP17-050",
+              "count": 3
+            },
+            {
+              "id": "OP17-045",
+              "count": 4
+            },
+            {
+              "id": "OP17-052",
+              "count": 4
+            },
+            {
+              "id": "OP17-054",
+              "count": 4
+            },
+            {
+              "id": "OP17-046",
+              "count": 4
+            },
+            {
+              "id": "OP17-042",
+              "count": 3
+            },
+            {
+              "id": "OP17-049",
+              "count": 4
+            },
+            {
+              "id": "OP17-040",
+              "count": 4
+            },
+            {
+              "id": "OP17-048",
+              "count": 4
+            },
+            {
+              "id": "OP14-049",
+              "count": 1
+            },
+            {
+              "id": "OP17-118",
+              "count": 4
+            },
+            {
+              "id": "OP17-056",
+              "count": 4
+            },
+            {
+              "id": "OP17-055",
+              "count": 4
+            }
+          ]
+        },
         {
           "place": "1st",
           "placeMin": 1,
@@ -387,74 +455,6 @@
               "count": 4
             }
           ]
-        },
-        {
-          "place": "2nd",
-          "placeMin": 2,
-          "player": "As",
-          "event": "Regional Alicante",
-          "date": "2026-11-29",
-          "players": 1536,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Rocks/553652",
-          "source": "TCGplayer",
-          "cards": [
-            {
-              "id": "OP08-051",
-              "count": 3
-            },
-            {
-              "id": "OP17-050",
-              "count": 2
-            },
-            {
-              "id": "OP17-045",
-              "count": 4
-            },
-            {
-              "id": "OP17-052",
-              "count": 4
-            },
-            {
-              "id": "OP17-054",
-              "count": 4
-            },
-            {
-              "id": "OP17-046",
-              "count": 4
-            },
-            {
-              "id": "OP17-044",
-              "count": 2
-            },
-            {
-              "id": "OP17-042",
-              "count": 3
-            },
-            {
-              "id": "OP17-049",
-              "count": 4
-            },
-            {
-              "id": "OP17-040",
-              "count": 4
-            },
-            {
-              "id": "OP17-048",
-              "count": 4
-            },
-            {
-              "id": "OP17-118",
-              "count": 4
-            },
-            {
-              "id": "OP17-056",
-              "count": 4
-            },
-            {
-              "id": "OP17-055",
-              "count": 4
-            }
-          ]
         }
       ],
       "online": {
@@ -471,10 +471,86 @@
       "colors": [
         "Blue"
       ],
-      "points": 10,
-      "share": 11.11,
-      "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Buggy/553653",
+      "points": 17,
+      "share": 14.17,
+      "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Buggy/553903",
       "lists": [
+        {
+          "place": "3rd-4th",
+          "placeMin": 3,
+          "player": "David A",
+          "event": "Regional Peoria",
+          "date": "2026-12-06",
+          "players": 768,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Buggy/553903",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP09-056",
+              "count": 4
+            },
+            {
+              "id": "OP17-054",
+              "count": 2
+            },
+            {
+              "id": "ST25-004",
+              "count": 4
+            },
+            {
+              "id": "ST25-002",
+              "count": 4
+            },
+            {
+              "id": "ST25-005",
+              "count": 4
+            },
+            {
+              "id": "ST25-001",
+              "count": 2
+            },
+            {
+              "id": "OP16-056",
+              "count": 4
+            },
+            {
+              "id": "OP12-049",
+              "count": 2
+            },
+            {
+              "id": "OP09-048",
+              "count": 4
+            },
+            {
+              "id": "OP16-051",
+              "count": 2
+            },
+            {
+              "id": "ST25-003",
+              "count": 4
+            },
+            {
+              "id": "EB05-021",
+              "count": 4
+            },
+            {
+              "id": "OP09-051",
+              "count": 3
+            },
+            {
+              "id": "OP18-059",
+              "count": 2
+            },
+            {
+              "id": "OP09-057",
+              "count": 4
+            },
+            {
+              "id": "OP16-058",
+              "count": 1
+            }
+          ]
+        },
         {
           "place": "3rd-4th",
           "placeMin": 3,
@@ -627,78 +703,6 @@
               "count": 2
             }
           ]
-        },
-        {
-          "place": "5th-8th",
-          "placeMin": 5,
-          "player": "KDZ Millan",
-          "event": "Regional Alicante",
-          "date": "2026-11-29",
-          "players": 1536,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Buggy/553659",
-          "source": "TCGplayer",
-          "cards": [
-            {
-              "id": "OP09-056",
-              "count": 4
-            },
-            {
-              "id": "OP18-047",
-              "count": 3
-            },
-            {
-              "id": "OP18-051",
-              "count": 3
-            },
-            {
-              "id": "ST25-002",
-              "count": 4
-            },
-            {
-              "id": "ST25-005",
-              "count": 4
-            },
-            {
-              "id": "ST25-001",
-              "count": 3
-            },
-            {
-              "id": "OP16-056",
-              "count": 4
-            },
-            {
-              "id": "OP09-048",
-              "count": 4
-            },
-            {
-              "id": "P-084",
-              "count": 1
-            },
-            {
-              "id": "ST25-003",
-              "count": 4
-            },
-            {
-              "id": "EB05-021",
-              "count": 4
-            },
-            {
-              "id": "OP09-051",
-              "count": 4
-            },
-            {
-              "id": "OP18-059",
-              "count": 2
-            },
-            {
-              "id": "OP09-057",
-              "count": 4
-            },
-            {
-              "id": "OP09-060",
-              "count": 2
-            }
-          ]
         }
       ],
       "online": {
@@ -710,13 +714,246 @@
     },
     {
       "rank": 4,
+      "name": "Red/Purple Luffy",
+      "leaderId": "ST10-002",
+      "colors": [
+        "Purple",
+        "Red"
+      ],
+      "points": 7,
+      "share": 5.83,
+      "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Purple-Luffy/553920",
+      "lists": [
+        {
+          "place": "3rd-4th",
+          "placeMin": 3,
+          "player": "Flame・D・Wingman",
+          "event": "Regional Utrecht",
+          "date": "2026-12-06",
+          "players": 1024,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Purple-Luffy/553920",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "EB04-002",
+              "count": 4
+            },
+            {
+              "id": "OP13-016",
+              "count": 1
+            },
+            {
+              "id": "OP01-016",
+              "count": 4
+            },
+            {
+              "id": "EB05-033",
+              "count": 4
+            },
+            {
+              "id": "OP17-074",
+              "count": 4
+            },
+            {
+              "id": "ST18-001",
+              "count": 4
+            },
+            {
+              "id": "OP05-067",
+              "count": 4
+            },
+            {
+              "id": "EB01-061",
+              "count": 3
+            },
+            {
+              "id": "EB04-007",
+              "count": 4
+            },
+            {
+              "id": "P-107",
+              "count": 2
+            },
+            {
+              "id": "OP05-119",
+              "count": 4
+            },
+            {
+              "id": "OP15-078",
+              "count": 4
+            },
+            {
+              "id": "OP09-078",
+              "count": 4
+            },
+            {
+              "id": "ST31-005",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "place": "3rd-4th",
+          "placeMin": 3,
+          "player": "Savirix",
+          "event": "Regional Alicante",
+          "date": "2026-11-29",
+          "players": 1536,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Purple-Luffy/553655",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "EB04-002",
+              "count": 3
+            },
+            {
+              "id": "OP13-016",
+              "count": 2
+            },
+            {
+              "id": "OP01-016",
+              "count": 4
+            },
+            {
+              "id": "EB05-033",
+              "count": 4
+            },
+            {
+              "id": "ST21-003",
+              "count": 2
+            },
+            {
+              "id": "OP17-074",
+              "count": 4
+            },
+            {
+              "id": "ST18-001",
+              "count": 4
+            },
+            {
+              "id": "OP05-067",
+              "count": 1
+            },
+            {
+              "id": "EB01-061",
+              "count": 4
+            },
+            {
+              "id": "EB04-007",
+              "count": 4
+            },
+            {
+              "id": "P-107",
+              "count": 2
+            },
+            {
+              "id": "OP05-119",
+              "count": 4
+            },
+            {
+              "id": "OP15-078",
+              "count": 4
+            },
+            {
+              "id": "OP09-078",
+              "count": 4
+            },
+            {
+              "id": "ST31-005",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "place": "5th",
+          "placeMin": 5,
+          "player": "RubenTR",
+          "event": "[OP18] ChinoizeCup #141 WEDNESDAY",
+          "date": "2026-11-25",
+          "players": 78,
+          "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/rubentr/decklist",
+          "source": "Limitless Play",
+          "record": {
+            "wins": 5,
+            "losses": 1,
+            "ties": 0
+          },
+          "cards": [
+            {
+              "id": "OP01-016",
+              "count": 4
+            },
+            {
+              "id": "EB04-002",
+              "count": 4
+            },
+            {
+              "id": "EB05-033",
+              "count": 4
+            },
+            {
+              "id": "ST21-003",
+              "count": 2
+            },
+            {
+              "id": "OP17-074",
+              "count": 4
+            },
+            {
+              "id": "OP05-067",
+              "count": 3
+            },
+            {
+              "id": "ST18-001",
+              "count": 3
+            },
+            {
+              "id": "EB01-061",
+              "count": 4
+            },
+            {
+              "id": "EB04-007",
+              "count": 4
+            },
+            {
+              "id": "P-107",
+              "count": 3
+            },
+            {
+              "id": "OP05-119",
+              "count": 4
+            },
+            {
+              "id": "OP15-078",
+              "count": 4
+            },
+            {
+              "id": "OP09-078",
+              "count": 3
+            },
+            {
+              "id": "ST31-005",
+              "count": 4
+            }
+          ]
+        }
+      ],
+      "online": {
+        "wins": 17,
+        "losses": 15,
+        "ties": 0,
+        "players": 7
+      }
+    },
+    {
+      "rank": 5,
       "name": "Purple Enel",
       "leaderId": "OP15-058",
       "colors": [
         "Purple"
       ],
-      "points": 4,
-      "share": 4.44,
+      "points": 5,
+      "share": 4.17,
       "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/neoerlandsson/decklist",
       "lists": [
         {
@@ -879,11 +1116,11 @@
         {
           "place": "9th-16th",
           "placeMin": 9,
-          "player": "Brock",
-          "event": "Regional Alicante",
-          "date": "2026-11-29",
-          "players": 1536,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Enel/553668",
+          "player": "Gionni",
+          "event": "Regional Utrecht",
+          "date": "2026-12-06",
+          "players": 1024,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Enel/553928",
           "source": "TCGplayer",
           "cards": [
             {
@@ -896,15 +1133,15 @@
             },
             {
               "id": "OP15-066",
-              "count": 3
+              "count": 4
             },
             {
               "id": "OP15-067",
               "count": 4
             },
             {
-              "id": "OP15-071",
-              "count": 3
+              "id": "OP09-072",
+              "count": 2
             },
             {
               "id": "ST10-010",
@@ -957,243 +1194,6 @@
       }
     },
     {
-      "rank": 5,
-      "name": "Red/Purple Luffy",
-      "leaderId": "ST10-002",
-      "colors": [
-        "Purple",
-        "Red"
-      ],
-      "points": 4,
-      "share": 4.44,
-      "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Purple-Luffy/553655",
-      "lists": [
-        {
-          "place": "3rd-4th",
-          "placeMin": 3,
-          "player": "Savirix",
-          "event": "Regional Alicante",
-          "date": "2026-11-29",
-          "players": 1536,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Purple-Luffy/553655",
-          "source": "TCGplayer",
-          "cards": [
-            {
-              "id": "EB04-002",
-              "count": 3
-            },
-            {
-              "id": "OP13-016",
-              "count": 2
-            },
-            {
-              "id": "OP01-016",
-              "count": 4
-            },
-            {
-              "id": "EB05-033",
-              "count": 4
-            },
-            {
-              "id": "ST21-003",
-              "count": 2
-            },
-            {
-              "id": "OP17-074",
-              "count": 4
-            },
-            {
-              "id": "ST18-001",
-              "count": 4
-            },
-            {
-              "id": "OP05-067",
-              "count": 1
-            },
-            {
-              "id": "EB01-061",
-              "count": 4
-            },
-            {
-              "id": "EB04-007",
-              "count": 4
-            },
-            {
-              "id": "P-107",
-              "count": 2
-            },
-            {
-              "id": "OP05-119",
-              "count": 4
-            },
-            {
-              "id": "OP15-078",
-              "count": 4
-            },
-            {
-              "id": "OP09-078",
-              "count": 4
-            },
-            {
-              "id": "ST31-005",
-              "count": 4
-            }
-          ]
-        },
-        {
-          "place": "5th",
-          "placeMin": 5,
-          "player": "RubenTR",
-          "event": "[OP18] ChinoizeCup #141 WEDNESDAY",
-          "date": "2026-11-25",
-          "players": 78,
-          "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/rubentr/decklist",
-          "source": "Limitless Play",
-          "record": {
-            "wins": 5,
-            "losses": 1,
-            "ties": 0
-          },
-          "cards": [
-            {
-              "id": "OP01-016",
-              "count": 4
-            },
-            {
-              "id": "EB04-002",
-              "count": 4
-            },
-            {
-              "id": "EB05-033",
-              "count": 4
-            },
-            {
-              "id": "ST21-003",
-              "count": 2
-            },
-            {
-              "id": "OP17-074",
-              "count": 4
-            },
-            {
-              "id": "OP05-067",
-              "count": 3
-            },
-            {
-              "id": "ST18-001",
-              "count": 3
-            },
-            {
-              "id": "EB01-061",
-              "count": 4
-            },
-            {
-              "id": "EB04-007",
-              "count": 4
-            },
-            {
-              "id": "P-107",
-              "count": 3
-            },
-            {
-              "id": "OP05-119",
-              "count": 4
-            },
-            {
-              "id": "OP15-078",
-              "count": 4
-            },
-            {
-              "id": "OP09-078",
-              "count": 3
-            },
-            {
-              "id": "ST31-005",
-              "count": 4
-            }
-          ]
-        },
-        {
-          "place": "9th-16th",
-          "placeMin": 9,
-          "player": "Gorras",
-          "event": "Regional Alicante",
-          "date": "2026-11-29",
-          "players": 1536,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Purple-Luffy/553664",
-          "source": "TCGplayer",
-          "cards": [
-            {
-              "id": "EB04-002",
-              "count": 3
-            },
-            {
-              "id": "OP01-016",
-              "count": 4
-            },
-            {
-              "id": "EB05-033",
-              "count": 4
-            },
-            {
-              "id": "ST21-003",
-              "count": 3
-            },
-            {
-              "id": "OP17-074",
-              "count": 4
-            },
-            {
-              "id": "ST18-001",
-              "count": 3
-            },
-            {
-              "id": "OP05-067",
-              "count": 4
-            },
-            {
-              "id": "EB01-061",
-              "count": 2
-            },
-            {
-              "id": "EB02-061",
-              "count": 1
-            },
-            {
-              "id": "EB04-007",
-              "count": 4
-            },
-            {
-              "id": "P-107",
-              "count": 2
-            },
-            {
-              "id": "OP05-119",
-              "count": 4
-            },
-            {
-              "id": "OP15-078",
-              "count": 4
-            },
-            {
-              "id": "OP09-078",
-              "count": 4
-            },
-            {
-              "id": "ST31-005",
-              "count": 4
-            }
-          ]
-        }
-      ],
-      "online": {
-        "wins": 17,
-        "losses": 15,
-        "ties": 0,
-        "players": 7
-      }
-    },
-    {
       "rank": 6,
       "name": "Green/Purple Franky",
       "leaderId": "OP18-021",
@@ -1201,8 +1201,8 @@
         "Green",
         "Purple"
       ],
-      "points": 2,
-      "share": 2.22,
+      "points": 4,
+      "share": 3.33,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Purple-Franky/553651",
       "lists": [
         {
@@ -1341,6 +1341,78 @@
               "count": 4
             }
           ]
+        },
+        {
+          "place": "5th-8th",
+          "placeMin": 5,
+          "player": "kramo",
+          "event": "Regional Peoria",
+          "date": "2026-12-06",
+          "players": 768,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Purple-Franky/553905",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "EB02-017",
+              "count": 4
+            },
+            {
+              "id": "OP18-061",
+              "count": 4
+            },
+            {
+              "id": "PRB02-005",
+              "count": 3
+            },
+            {
+              "id": "OP18-031",
+              "count": 2
+            },
+            {
+              "id": "OP18-072",
+              "count": 2
+            },
+            {
+              "id": "OP18-027",
+              "count": 4
+            },
+            {
+              "id": "EB02-035",
+              "count": 3
+            },
+            {
+              "id": "OP18-034",
+              "count": 4
+            },
+            {
+              "id": "OP15-078",
+              "count": 4
+            },
+            {
+              "id": "OP09-078",
+              "count": 4
+            },
+            {
+              "id": "OP18-038",
+              "count": 2
+            },
+            {
+              "id": "OP18-078",
+              "count": 3
+            },
+            {
+              "id": "OP18-076",
+              "count": 4
+            },
+            {
+              "id": "OP18-075",
+              "count": 4
+            },
+            {
+              "id": "OP18-077",
+              "count": 3
+            }
+          ]
         }
       ],
       "online": {
@@ -1352,13 +1424,769 @@
     },
     {
       "rank": 7,
+      "name": "Green/Yellow Robin",
+      "leaderId": "EB05-010",
+      "colors": [
+        "Green",
+        "Yellow"
+      ],
+      "points": 4,
+      "share": 3.33,
+      "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Yellow-Robin/553919",
+      "lists": [
+        {
+          "place": "3rd-4th",
+          "placeMin": 3,
+          "player": "DennisW",
+          "event": "Regional Utrecht",
+          "date": "2026-12-06",
+          "players": 1024,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Yellow-Robin/553919",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP09-106",
+              "count": 4
+            },
+            {
+              "id": "EB05-050",
+              "count": 3
+            },
+            {
+              "id": "OP13-113",
+              "count": 3
+            },
+            {
+              "id": "EB05-057",
+              "count": 3
+            },
+            {
+              "id": "OP17-109",
+              "count": 4
+            },
+            {
+              "id": "EB04-018",
+              "count": 2
+            },
+            {
+              "id": "OP12-112",
+              "count": 3
+            },
+            {
+              "id": "OP18-031",
+              "count": 3
+            },
+            {
+              "id": "EB05-052",
+              "count": 3
+            },
+            {
+              "id": "EB04-058",
+              "count": 2
+            },
+            {
+              "id": "EB05-055",
+              "count": 4
+            },
+            {
+              "id": "OP17-114",
+              "count": 3
+            },
+            {
+              "id": "EB05-016",
+              "count": 3
+            },
+            {
+              "id": "OP13-031",
+              "count": 2
+            },
+            {
+              "id": "OP17-112",
+              "count": 1
+            },
+            {
+              "id": "OP17-022",
+              "count": 3
+            },
+            {
+              "id": "OP14-118",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "place": "9th-16th",
+          "placeMin": 9,
+          "player": "Danielhmasso",
+          "event": "Regional Peoria",
+          "date": "2026-12-06",
+          "players": 768,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Yellow-Robin/553914",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP09-106",
+              "count": 4
+            },
+            {
+              "id": "EB05-050",
+              "count": 3
+            },
+            {
+              "id": "OP13-113",
+              "count": 4
+            },
+            {
+              "id": "OP06-106",
+              "count": 3
+            },
+            {
+              "id": "EB05-057",
+              "count": 4
+            },
+            {
+              "id": "OP17-109",
+              "count": 4
+            },
+            {
+              "id": "OP18-031",
+              "count": 3
+            },
+            {
+              "id": "EB05-052",
+              "count": 2
+            },
+            {
+              "id": "EB04-058",
+              "count": 2
+            },
+            {
+              "id": "EB05-055",
+              "count": 4
+            },
+            {
+              "id": "OP17-114",
+              "count": 3
+            },
+            {
+              "id": "EB05-016",
+              "count": 4
+            },
+            {
+              "id": "OP14-108",
+              "count": 3
+            },
+            {
+              "id": "OP17-022",
+              "count": 3
+            },
+            {
+              "id": "OP14-118",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "place": "9th-16th",
+          "placeMin": 9,
+          "player": "MaGe",
+          "event": "Regional Alicante",
+          "date": "2026-11-29",
+          "players": 1536,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Yellow-Robin/553661",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP09-106",
+              "count": 4
+            },
+            {
+              "id": "EB05-050",
+              "count": 3
+            },
+            {
+              "id": "OP13-113",
+              "count": 3
+            },
+            {
+              "id": "EB05-057",
+              "count": 3
+            },
+            {
+              "id": "OP17-109",
+              "count": 4
+            },
+            {
+              "id": "EB04-018",
+              "count": 2
+            },
+            {
+              "id": "OP12-112",
+              "count": 3
+            },
+            {
+              "id": "OP18-031",
+              "count": 3
+            },
+            {
+              "id": "EB05-052",
+              "count": 3
+            },
+            {
+              "id": "EB04-058",
+              "count": 2
+            },
+            {
+              "id": "EB05-055",
+              "count": 4
+            },
+            {
+              "id": "OP17-114",
+              "count": 3
+            },
+            {
+              "id": "EB05-016",
+              "count": 3
+            },
+            {
+              "id": "OP13-031",
+              "count": 2
+            },
+            {
+              "id": "OP17-112",
+              "count": 1
+            },
+            {
+              "id": "OP17-022",
+              "count": 3
+            },
+            {
+              "id": "OP14-118",
+              "count": 4
+            }
+          ]
+        }
+      ],
+      "online": {
+        "wins": 10,
+        "losses": 10,
+        "ties": 0,
+        "players": 5
+      }
+    },
+    {
+      "rank": 8,
+      "name": "Red Law",
+      "leaderId": "OP14-001",
+      "colors": [
+        "Red"
+      ],
+      "points": 4,
+      "share": 3.33,
+      "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Law/553923",
+      "lists": [
+        {
+          "place": "5th-8th",
+          "placeMin": 5,
+          "player": "Kenpachi",
+          "event": "Regional Utrecht",
+          "date": "2026-12-06",
+          "players": 1024,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Law/553923",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP14-013",
+              "count": 4
+            },
+            {
+              "id": "OP14-010",
+              "count": 2
+            },
+            {
+              "id": "OP15-009",
+              "count": 3
+            },
+            {
+              "id": "OP18-011",
+              "count": 2
+            },
+            {
+              "id": "OP14-011",
+              "count": 3
+            },
+            {
+              "id": "OP14-004",
+              "count": 3
+            },
+            {
+              "id": "EB05-006",
+              "count": 2
+            },
+            {
+              "id": "OP07-005",
+              "count": 1
+            },
+            {
+              "id": "OP17-016",
+              "count": 2
+            },
+            {
+              "id": "OP14-002",
+              "count": 4
+            },
+            {
+              "id": "PRB02-003",
+              "count": 4
+            },
+            {
+              "id": "EB05-001",
+              "count": 4
+            },
+            {
+              "id": "OP14-015",
+              "count": 3
+            },
+            {
+              "id": "OP14-009",
+              "count": 3
+            },
+            {
+              "id": "OP17-005",
+              "count": 3
+            },
+            {
+              "id": "OP09-118",
+              "count": 1
+            },
+            {
+              "id": "OP14-019",
+              "count": 4
+            },
+            {
+              "id": "OP14-018",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "place": "5th-8th",
+          "placeMin": 5,
+          "player": "Astrox",
+          "event": "Regional Peoria",
+          "date": "2026-12-06",
+          "players": 768,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Law/553906",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP14-013",
+              "count": 4
+            },
+            {
+              "id": "OP14-010",
+              "count": 2
+            },
+            {
+              "id": "OP15-009",
+              "count": 3
+            },
+            {
+              "id": "OP14-011",
+              "count": 4
+            },
+            {
+              "id": "OP14-004",
+              "count": 4
+            },
+            {
+              "id": "EB05-006",
+              "count": 2
+            },
+            {
+              "id": "OP07-005",
+              "count": 2
+            },
+            {
+              "id": "OP17-016",
+              "count": 4
+            },
+            {
+              "id": "OP14-002",
+              "count": 4
+            },
+            {
+              "id": "PRB02-003",
+              "count": 4
+            },
+            {
+              "id": "EB05-001",
+              "count": 4
+            },
+            {
+              "id": "OP14-015",
+              "count": 3
+            },
+            {
+              "id": "OP14-009",
+              "count": 3
+            },
+            {
+              "id": "OP17-005",
+              "count": 3
+            },
+            {
+              "id": "OP14-019",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "place": "9th-16th",
+          "placeMin": 9,
+          "player": "Gier_deziermierung",
+          "event": "Regional Utrecht",
+          "date": "2026-12-06",
+          "players": 1024,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Law/553926",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP14-013",
+              "count": 4
+            },
+            {
+              "id": "OP14-010",
+              "count": 3
+            },
+            {
+              "id": "OP15-009",
+              "count": 3
+            },
+            {
+              "id": "OP14-011",
+              "count": 2
+            },
+            {
+              "id": "OP14-004",
+              "count": 4
+            },
+            {
+              "id": "EB05-006",
+              "count": 3
+            },
+            {
+              "id": "OP17-016",
+              "count": 2
+            },
+            {
+              "id": "OP14-002",
+              "count": 4
+            },
+            {
+              "id": "PRB02-003",
+              "count": 4
+            },
+            {
+              "id": "OP14-014",
+              "count": 2
+            },
+            {
+              "id": "EB05-001",
+              "count": 4
+            },
+            {
+              "id": "OP14-007",
+              "count": 2
+            },
+            {
+              "id": "OP14-015",
+              "count": 1
+            },
+            {
+              "id": "EB04-007",
+              "count": 2
+            },
+            {
+              "id": "OP14-009",
+              "count": 3
+            },
+            {
+              "id": "OP17-005",
+              "count": 3
+            },
+            {
+              "id": "OP14-019",
+              "count": 4
+            }
+          ]
+        }
+      ],
+      "online": {
+        "wins": 2,
+        "losses": 4,
+        "ties": 0,
+        "players": 1
+      }
+    },
+    {
+      "rank": 9,
+      "name": "Purple/Black Gunko",
+      "leaderId": "OP18-060",
+      "colors": [
+        "Purple",
+        "Black"
+      ],
+      "points": 3,
+      "share": 2.5,
+      "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Black-Gunko/553901",
+      "lists": [
+        {
+          "place": "1st",
+          "placeMin": 1,
+          "player": "iMiserysCompany",
+          "event": "Regional Peoria",
+          "date": "2026-12-06",
+          "players": 768,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Black-Gunko/553901",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP18-085",
+              "count": 4
+            },
+            {
+              "id": "OP18-084",
+              "count": 4
+            },
+            {
+              "id": "EB05-034",
+              "count": 1
+            },
+            {
+              "id": "OP17-074",
+              "count": 4
+            },
+            {
+              "id": "EB05-046",
+              "count": 1
+            },
+            {
+              "id": "OP18-064",
+              "count": 3
+            },
+            {
+              "id": "OP18-083",
+              "count": 4
+            },
+            {
+              "id": "OP13-091",
+              "count": 1
+            },
+            {
+              "id": "OP18-088",
+              "count": 3
+            },
+            {
+              "id": "OP18-119",
+              "count": 4
+            },
+            {
+              "id": "OP18-093",
+              "count": 5
+            },
+            {
+              "id": "OP14-069",
+              "count": 1
+            },
+            {
+              "id": "OP18-065",
+              "count": 1
+            },
+            {
+              "id": "OP15-078",
+              "count": 3
+            },
+            {
+              "id": "OP18-096",
+              "count": 4
+            },
+            {
+              "id": "OP05-077",
+              "count": 3
+            },
+            {
+              "id": "OP18-097",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "place": "1st",
+          "placeMin": 1,
+          "player": "Moses1234",
+          "event": "[OP18] ChinoizeCup #141 WEDNESDAY",
+          "date": "2026-11-25",
+          "players": 78,
+          "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/moses1234/decklist",
+          "source": "Limitless Play",
+          "record": {
+            "wins": 6,
+            "losses": 0,
+            "ties": 0
+          },
+          "cards": [
+            {
+              "id": "OP18-084",
+              "count": 4
+            },
+            {
+              "id": "OP18-085",
+              "count": 4
+            },
+            {
+              "id": "EB05-034",
+              "count": 2
+            },
+            {
+              "id": "EB05-047",
+              "count": 2
+            },
+            {
+              "id": "OP18-064",
+              "count": 4
+            },
+            {
+              "id": "OP18-083",
+              "count": 4
+            },
+            {
+              "id": "OP18-088",
+              "count": 3
+            },
+            {
+              "id": "OP13-091",
+              "count": 1
+            },
+            {
+              "id": "OP18-119",
+              "count": 4
+            },
+            {
+              "id": "OP18-093",
+              "count": 5
+            },
+            {
+              "id": "OP18-065",
+              "count": 2
+            },
+            {
+              "id": "OP15-078",
+              "count": 3
+            },
+            {
+              "id": "OP18-095",
+              "count": 4
+            },
+            {
+              "id": "OP18-096",
+              "count": 4
+            },
+            {
+              "id": "OP18-097",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "place": "9th-16th",
+          "placeMin": 9,
+          "player": "Jubby",
+          "event": "Regional Peoria",
+          "date": "2026-12-06",
+          "players": 768,
+          "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Black-Gunko/553912",
+          "source": "TCGplayer",
+          "cards": [
+            {
+              "id": "OP18-085",
+              "count": 4
+            },
+            {
+              "id": "OP18-084",
+              "count": 4
+            },
+            {
+              "id": "EB05-034",
+              "count": 1
+            },
+            {
+              "id": "OP18-064",
+              "count": 4
+            },
+            {
+              "id": "OP18-083",
+              "count": 4
+            },
+            {
+              "id": "OP13-091",
+              "count": 1
+            },
+            {
+              "id": "OP18-088",
+              "count": 2
+            },
+            {
+              "id": "OP18-119",
+              "count": 4
+            },
+            {
+              "id": "OP18-093",
+              "count": 5
+            },
+            {
+              "id": "OP18-065",
+              "count": 2
+            },
+            {
+              "id": "OP15-078",
+              "count": 4
+            },
+            {
+              "id": "OP18-096",
+              "count": 4
+            },
+            {
+              "id": "OP18-095",
+              "count": 4
+            },
+            {
+              "id": "OP05-077",
+              "count": 3
+            },
+            {
+              "id": "OP18-097",
+              "count": 4
+            }
+          ]
+        }
+      ],
+      "online": {
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "players": 4
+      }
+    },
+    {
+      "rank": 10,
       "name": "Black Blackbeard",
       "leaderId": "OP09-081",
       "colors": [
         "Black"
       ],
       "points": 2,
-      "share": 2.22,
+      "share": 1.67,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Black-Blackbeard/553119",
       "lists": [
         {
@@ -1515,442 +2343,6 @@
         }
       ],
       "online": null
-    },
-    {
-      "rank": 8,
-      "name": "Purple Kaido",
-      "leaderId": "OP17-058",
-      "colors": [
-        "Purple"
-      ],
-      "points": 2,
-      "share": 2.22,
-      "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Kaido/553121",
-      "lists": [
-        {
-          "place": "3rd-4th",
-          "placeMin": 3,
-          "player": "Imran",
-          "event": "Regional Bordeaux",
-          "date": "2026-11-15",
-          "players": 1024,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Kaido/553121",
-          "source": "TCGplayer",
-          "cards": [
-            {
-              "id": "EB04-032",
-              "count": 4
-            },
-            {
-              "id": "EB05-037",
-              "count": 4
-            },
-            {
-              "id": "OP17-073",
-              "count": 4
-            },
-            {
-              "id": "OP17-074",
-              "count": 4
-            },
-            {
-              "id": "OP08-074",
-              "count": 1
-            },
-            {
-              "id": "EB04-031",
-              "count": 4
-            },
-            {
-              "id": "EB04-030",
-              "count": 3
-            },
-            {
-              "id": "OP17-065",
-              "count": 4
-            },
-            {
-              "id": "OP17-061",
-              "count": 4
-            },
-            {
-              "id": "ST34-004",
-              "count": 3
-            },
-            {
-              "id": "OP17-062",
-              "count": 3
-            },
-            {
-              "id": "OP15-078",
-              "count": 4
-            },
-            {
-              "id": "EB04-040",
-              "count": 1
-            },
-            {
-              "id": "OP07-077",
-              "count": 4
-            },
-            {
-              "id": "OP07-076",
-              "count": 3
-            }
-          ]
-        },
-        {
-          "place": "3rd-4th",
-          "placeMin": 3,
-          "player": "Mediavilla",
-          "event": "Regional Porto",
-          "date": "2026-11-08",
-          "players": 512,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Kaido/552660",
-          "source": "TCGplayer",
-          "cards": [
-            {
-              "id": "EB04-032",
-              "count": 4
-            },
-            {
-              "id": "EB05-037",
-              "count": 4
-            },
-            {
-              "id": "OP17-073",
-              "count": 4
-            },
-            {
-              "id": "OP17-074",
-              "count": 4
-            },
-            {
-              "id": "EB04-031",
-              "count": 4
-            },
-            {
-              "id": "EB04-030",
-              "count": 2
-            },
-            {
-              "id": "OP17-065",
-              "count": 4
-            },
-            {
-              "id": "OP17-061",
-              "count": 4
-            },
-            {
-              "id": "ST34-004",
-              "count": 3
-            },
-            {
-              "id": "OP17-062",
-              "count": 3
-            },
-            {
-              "id": "OP15-078",
-              "count": 4
-            },
-            {
-              "id": "OP17-076",
-              "count": 2
-            },
-            {
-              "id": "OP07-077",
-              "count": 4
-            },
-            {
-              "id": "OP07-076",
-              "count": 4
-            }
-          ]
-        }
-      ],
-      "online": null
-    },
-    {
-      "rank": 9,
-      "name": "Green/Yellow Robin",
-      "leaderId": "EB05-010",
-      "colors": [
-        "Green",
-        "Yellow"
-      ],
-      "points": 2,
-      "share": 2.22,
-      "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Yellow-Robin/553661",
-      "lists": [
-        {
-          "place": "9th-16th",
-          "placeMin": 9,
-          "player": "MaGe",
-          "event": "Regional Alicante",
-          "date": "2026-11-29",
-          "players": 1536,
-          "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Yellow-Robin/553661",
-          "source": "TCGplayer",
-          "cards": [
-            {
-              "id": "OP09-106",
-              "count": 4
-            },
-            {
-              "id": "EB05-050",
-              "count": 3
-            },
-            {
-              "id": "OP13-113",
-              "count": 3
-            },
-            {
-              "id": "EB05-057",
-              "count": 3
-            },
-            {
-              "id": "OP17-109",
-              "count": 4
-            },
-            {
-              "id": "EB04-018",
-              "count": 2
-            },
-            {
-              "id": "OP12-112",
-              "count": 3
-            },
-            {
-              "id": "OP18-031",
-              "count": 3
-            },
-            {
-              "id": "EB05-052",
-              "count": 3
-            },
-            {
-              "id": "EB04-058",
-              "count": 2
-            },
-            {
-              "id": "EB05-055",
-              "count": 4
-            },
-            {
-              "id": "OP17-114",
-              "count": 3
-            },
-            {
-              "id": "EB05-016",
-              "count": 3
-            },
-            {
-              "id": "OP13-031",
-              "count": 2
-            },
-            {
-              "id": "OP17-112",
-              "count": 1
-            },
-            {
-              "id": "OP17-022",
-              "count": 3
-            },
-            {
-              "id": "OP14-118",
-              "count": 4
-            }
-          ]
-        },
-        {
-          "place": "10th",
-          "placeMin": 10,
-          "player": "Roko Zoric",
-          "event": "[OP18] ChinoizeCup #141 WEDNESDAY",
-          "date": "2026-11-25",
-          "players": 78,
-          "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/morow/decklist",
-          "source": "Limitless Play",
-          "record": {
-            "wins": 4,
-            "losses": 2,
-            "ties": 0
-          },
-          "cards": [
-            {
-              "id": "OP09-106",
-              "count": 4
-            },
-            {
-              "id": "OP13-113",
-              "count": 3
-            },
-            {
-              "id": "EB05-050",
-              "count": 3
-            },
-            {
-              "id": "EB05-057",
-              "count": 3
-            },
-            {
-              "id": "OP17-109",
-              "count": 4
-            },
-            {
-              "id": "OP12-112",
-              "count": 3
-            },
-            {
-              "id": "EB05-052",
-              "count": 3
-            },
-            {
-              "id": "OP18-031",
-              "count": 3
-            },
-            {
-              "id": "EB04-018",
-              "count": 2
-            },
-            {
-              "id": "EB05-055",
-              "count": 4
-            },
-            {
-              "id": "EB04-058",
-              "count": 2
-            },
-            {
-              "id": "OP17-114",
-              "count": 3
-            },
-            {
-              "id": "EB05-016",
-              "count": 3
-            },
-            {
-              "id": "OP13-031",
-              "count": 2
-            },
-            {
-              "id": "OP17-022",
-              "count": 3
-            },
-            {
-              "id": "OP17-112",
-              "count": 1
-            },
-            {
-              "id": "OP14-118",
-              "count": 4
-            }
-          ]
-        }
-      ],
-      "online": {
-        "wins": 10,
-        "losses": 10,
-        "ties": 0,
-        "players": 5
-      }
-    },
-    {
-      "rank": 10,
-      "name": "Purple/Black Saint",
-      "leaderId": "OP18-060",
-      "colors": [
-        "Purple",
-        "Black"
-      ],
-      "points": 1,
-      "share": 1.11,
-      "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/moses1234/decklist",
-      "lists": [
-        {
-          "place": "1st",
-          "placeMin": 1,
-          "player": "Moses1234",
-          "event": "[OP18] ChinoizeCup #141 WEDNESDAY",
-          "date": "2026-11-25",
-          "players": 78,
-          "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/moses1234/decklist",
-          "source": "Limitless Play",
-          "record": {
-            "wins": 6,
-            "losses": 0,
-            "ties": 0
-          },
-          "cards": [
-            {
-              "id": "OP18-084",
-              "count": 4
-            },
-            {
-              "id": "OP18-085",
-              "count": 4
-            },
-            {
-              "id": "EB05-034",
-              "count": 2
-            },
-            {
-              "id": "EB05-047",
-              "count": 2
-            },
-            {
-              "id": "OP18-064",
-              "count": 4
-            },
-            {
-              "id": "OP18-083",
-              "count": 4
-            },
-            {
-              "id": "OP18-088",
-              "count": 3
-            },
-            {
-              "id": "OP13-091",
-              "count": 1
-            },
-            {
-              "id": "OP18-119",
-              "count": 4
-            },
-            {
-              "id": "OP18-093",
-              "count": 5
-            },
-            {
-              "id": "OP18-065",
-              "count": 2
-            },
-            {
-              "id": "OP15-078",
-              "count": 3
-            },
-            {
-              "id": "OP18-095",
-              "count": 4
-            },
-            {
-              "id": "OP18-096",
-              "count": 4
-            },
-            {
-              "id": "OP18-097",
-              "count": 4
-            }
-          ]
-        }
-      ],
-      "online": {
-        "wins": 7,
-        "losses": 7,
-        "ties": 0,
-        "players": 4
-      }
     }
   ],
   "stillPlayed": [
@@ -1963,6 +2355,6 @@
   "onlineEvents": 1,
   "onlinePlayers": 78,
   "sinceBan": "2026-10-12",
-  "fetchedAt": "2026-12-06T17:56:39.422Z",
+  "fetchedAt": "2026-12-07T22:57:04.727Z",
   "banListChecked": "2026-11-10"
 }
