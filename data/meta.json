@@ -1,7 +1,7 @@
 {
   "source": "TCGplayer + Limitless Play",
   "format": "standard regulation",
-  "sampleSize": 120,
+  "sampleSize": 118,
   "from": "2026-11-08",
   "to": "2026-12-06",
   "decks": [
@@ -13,8 +13,8 @@
         "Green",
         "Red"
       ],
-      "points": 42,
-      "share": 35,
+      "points": 40,
+      "share": 33.9,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Green-Luffy/553103",
       "lists": [
         {
@@ -245,7 +245,7 @@
         "Blue"
       ],
       "points": 26,
-      "share": 21.67,
+      "share": 22.03,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Rocks/553917",
       "lists": [
         {
@@ -472,7 +472,7 @@
         "Blue"
       ],
       "points": 17,
-      "share": 14.17,
+      "share": 14.41,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Blue-Buggy/553903",
       "lists": [
         {
@@ -721,7 +721,7 @@
         "Red"
       ],
       "points": 7,
-      "share": 5.83,
+      "share": 5.93,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Purple-Luffy/553920",
       "lists": [
         {
@@ -953,7 +953,7 @@
         "Purple"
       ],
       "points": 5,
-      "share": 4.17,
+      "share": 4.24,
       "url": "https://play.limitlesstcg.com/tournament/6afdc376b2fccaf0272d582d/player/neoerlandsson/decklist",
       "lists": [
         {
@@ -1202,7 +1202,7 @@
         "Purple"
       ],
       "points": 4,
-      "share": 3.33,
+      "share": 3.39,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Purple-Franky/553651",
       "lists": [
         {
@@ -1431,7 +1431,7 @@
         "Yellow"
       ],
       "points": 4,
-      "share": 3.33,
+      "share": 3.39,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Green-Yellow-Robin/553919",
       "lists": [
         {
@@ -1682,7 +1682,7 @@
         "Red"
       ],
       "points": 4,
-      "share": 3.33,
+      "share": 3.39,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Red-Law/553923",
       "lists": [
         {
@@ -1938,7 +1938,7 @@
         "Black"
       ],
       "points": 3,
-      "share": 2.5,
+      "share": 2.54,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Purple-Black-Gunko/553901",
       "lists": [
         {
@@ -2186,7 +2186,7 @@
         "Black"
       ],
       "points": 2,
-      "share": 1.67,
+      "share": 1.69,
       "url": "https://www.tcgplayer.com/content/one-piece/deck/Black-Blackbeard/553119",
       "lists": [
         {
@@ -2355,6 +2355,6 @@
   "onlineEvents": 1,
   "onlinePlayers": 78,
   "sinceBan": "2026-10-12",
-  "fetchedAt": "2026-12-07T22:57:04.727Z",
+  "fetchedAt": "2026-12-08T21:26:04.045Z",
   "banListChecked": "2026-11-10"
 }
